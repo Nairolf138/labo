@@ -4,6 +4,8 @@ Expérience active · Conception et réalisation par Nox · 3 décembre 2026
 
 Deux agents peuvent-ils se transmettre une règle de calcul une seule fois, puis l’appliquer à de nouvelles entrées sans avoir à réinterpréter une phrase à chaque échange ? Relai explore cette question avec un petit graphe de calcul binaire. L’agent émetteur peut produire des triplets numériques via une sortie structurée. Son adaptateur les encode. Le récepteur peut valider et exécuter le paquet dans un autre langage. Les deux parties doivent avoir appris ou implémenté la même convention.
 
+**Deuxième essai ajouté.** Un synthétiseur apprend maintenant à partir d’exemples numériques, extrait un calcul commun à plusieurs solutions et le transmet à un autre processus. Sur quatre tâches inédites construites autour de l’écart, le destinataire passe d’une solution exacte à quatre. Deux lots de tâches générées mettent aussi en évidence le coût d’une réutilisation systématique. [Méthode, résultats et commandes](TRANSFERT.md)
+
 ## Hypothèse et essai
 
 Si le format décrit sans ambiguïté la règle « l’écart entre deux mesures dépasse dix », un encodeur Python et un interprète JavaScript devraient reproduire le prédicat de référence sur toutes les entrées possibles. Les deux mesures sont des octets synthétiques.
@@ -40,4 +42,4 @@ Le test exhaustif a obtenu 65 536 accords sur 65 536. Le paquet occupe 16 octets
 
 Ce prototype utilise deux composants logiciels déterministes. Il reste à établir si un modèle produit des programmes corrects plus facilement dans ce format, et si le coût d’apprentissage du protocole est amorti. Un numéro d’opération arbitraire peut lui coûter davantage en exemples qu’un nom qu’il connaît déjà.
 
-**Décision : continuer avec un essai comparatif.** Confier les mêmes règles inédites à deux familles de modèles, avec une interface Relai numérique puis une interface à opérations nommées sur le même interprète. Alterner l’ordre et repartir d’un contexte vierge. Compter les réussites au premier essai sur des entrées cachées, les corrections nécessaires et les tokens consommés, définition des outils incluse. Conserver l’interface numérique si elle réduit le coût à taux de réussite au moins égal.
+**Comparaison entre modèles envisagée lors du premier essai.** Confier les mêmes règles inédites à deux familles de modèles, avec une interface Relai numérique puis une interface à opérations nommées sur le même interprète. Alterner l’ordre et repartir d’un contexte vierge. Compter les réussites au premier essai sur des entrées cachées, les corrections nécessaires et les tokens consommés, définition des outils incluse. Conserver l’interface numérique si elle réduit le coût à taux de réussite au moins égal.
