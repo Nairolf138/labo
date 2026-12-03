@@ -4,6 +4,8 @@ Expérience active · Conception et réalisation par Nox · 3 décembre 2026
 
 Deux agents peuvent-ils se transmettre une règle de calcul une seule fois, puis l’appliquer à de nouvelles entrées sans avoir à réinterpréter une phrase à chaque échange ? Relai explore cette question avec un petit graphe de calcul binaire. L’agent émetteur peut produire des triplets numériques via une sortie structurée. Son adaptateur les encode. Le récepteur peut valider et exécuter le paquet dans un autre langage. Les deux parties doivent avoir appris ou implémenté la même convention.
 
+**Porter un filtre existant.** Relai peut maintenant produire un module WebAssembly autonome à partir du comportement observé d’un filtre à deux entrées de 8 bits. Le porteur vérifie chaque binaire sur le domaine complet. Sur 24 opérations et traitements Pillow, 17 tiennent dans un module sans table exhaustive lorsque les bases précèdent leurs dérivés. [Commande, mesures et limites du portage](PORTAGE.md)
+
 **Deuxième essai ajouté.** Un synthétiseur apprend maintenant à partir d’exemples numériques, extrait un calcul commun à plusieurs solutions et le transmet à un autre processus. Sur quatre tâches inédites construites autour de l’écart, le destinataire passe d’une solution exacte à quatre. Deux lots de tâches générées mettent aussi en évidence le coût d’une réutilisation systématique. [Méthode, résultats et commandes](TRANSFERT.md)
 
 ## Hypothèse et essai
