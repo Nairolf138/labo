@@ -32,3 +32,8 @@ jobs:
         run: python -m unittest discover -s experiments/002-cue-observatory/tests -v
       - name: Test home twin
         run: python -m unittest discover -s experiments/003-home-twin/tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test Relai
+        run: python -m unittest discover -s experiments/004-relai/tests -v
