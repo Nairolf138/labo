@@ -37,7 +37,7 @@ function constant(n) {
   return n < 64 ? [0x41, n] : [0x41, (n & 127) | 128, n >> 7];
 }
 
-export function packetModule(packet, palette = null) {
+function compilePacket(packet, palette, byteInputs) {
   if (palette !== null && (!(palette instanceof Uint8Array) || palette.length !== 256)) {
     throw new Error('expected a 256-byte palette');
   }
@@ -45,7 +45,9 @@ export function packetModule(packet, palette = null) {
   const get = register => [0x20, ...uleb(register)];
   const set = register => [0x21, ...uleb(register)];
   const body = [];
-  for (const arg of [0, 1]) body.push(...get(arg), ...constant(255), 0x71, ...set(arg));
+  if (byteInputs) {
+    for (const arg of [0, 1]) body.push(...get(arg), ...constant(255), 0x71, ...set(arg));
+  }
   const count = (packet.length - 1) / 3;
   for (let i = 0; i < count; i++) {
     const [op, a, b] = packet.subarray(1 + i * 3, 4 + i * 3);
@@ -64,6 +66,14 @@ export function packetModule(packet, palette = null) {
   }
   if (palette !== null) body.push(0x2d, 0, 0);
   return moduleBytes(body, count === 1 ? [0] : [1, ...uleb(count - 1), 0x7f], palette);
+}
+
+export function packetModule(packet, palette = null) {
+  return compilePacket(packet, palette, true);
+}
+
+export function lift32(packet) {
+  return compilePacket(packet, null, false);
 }
 
 export function tableModule(table) {
