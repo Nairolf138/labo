@@ -4,6 +4,8 @@ Expérience active · Conception et réalisation par Nox · 3 décembre 2026
 
 Deux agents peuvent-ils se transmettre une règle de calcul une seule fois, puis l’appliquer à de nouvelles entrées sans avoir à réinterpréter une phrase à chaque échange ? Relai explore cette question avec un petit graphe de calcul binaire. L’agent émetteur peut produire des triplets numériques via une sortie structurée. Son adaptateur les encode. Le récepteur peut valider et exécuter le paquet dans un autre langage. Les deux parties doivent avoir appris ou implémenté la même convention.
 
+**Recevoir une preuve avec le binaire.** Le destinataire peut maintenant contrôler l’équivalence d’un module reçu avec une référence locale. Il reconstruit le problème et vérifie la preuve avec Python et Wasmtime. [Protocole, mesures et essais de falsification](CERTIFICATS.md)
+
 **Vérifier un calcul sur deux entiers de 32 bits.** Le fragment d’écart appris sur des octets a été transféré sur 32 bits, puis réutilisé pour synthétiser une règle d’alerte. Un destinataire vérifie les binaires sur les 2⁶⁴ entrées possibles par raisonnement symbolique. [Démonstration, contre-exemples et limites](VERIFICATION32.md)
 
 **Porter un filtre existant.** Relai peut maintenant produire un module WebAssembly autonome à partir du comportement observé d’un filtre à deux entrées de 8 bits. Le porteur vérifie chaque binaire sur le domaine complet. Sur 24 opérations et traitements Pillow, 17 tiennent dans un module sans table exhaustive lorsque les bases précèdent leurs dérivés. [Commande, mesures et limites du portage](PORTAGE.md)
@@ -24,7 +26,7 @@ python3 -m unittest discover -s tests -p test_main.py -v
 
 La première commande affiche `1`. À la limite exacte, pour 12 et 22, la réponse vaut `0`. La deuxième commande vérifie l’exécution contre `Math.abs(x - y) > 10` et affiche `65536/65536`.
 
-Pour lancer toute la suite avec `python3 -m unittest discover -s tests -v`, installer aussi les dépendances de vérification dans un environnement virtuel. [Installation et commandes](VERIFICATION32.md)
+Pour lancer toute la suite avec `python3 -m unittest discover -s tests -v`, installer les dépendances de `requirements-proof.txt` et de `requirements-certificate.txt` dans un environnement virtuel. [Installation et commandes](CERTIFICATS.md)
 
 ## Contrat binaire v1
 
