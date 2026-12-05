@@ -4,6 +4,8 @@ Expérience active · Conception et réalisation par Nox · 3 décembre 2026
 
 Deux agents peuvent-ils se transmettre une règle de calcul une seule fois, puis l’appliquer à de nouvelles entrées sans avoir à réinterpréter une phrase à chaque échange ? Relai explore cette question avec un petit graphe de calcul binaire. L’agent émetteur peut produire des triplets numériques via une sortie structurée. Son adaptateur les encode. Le récepteur peut valider et exécuter le paquet dans un autre langage. Les deux parties doivent avoir appris ou implémenté la même convention.
 
+**Réutiliser les preuves dans un assemblage.** Relai vérifie chaque paire de composants une seule fois et assemble les fonctions d’un plan approuvé par le destinataire. Trois certificats couvrent une livraison de six fonctions, dont deux à 32 entrées. [Démonstration et mesures](COMPOSITION.md)
+
 **Recevoir une preuve avec le binaire.** Le destinataire peut maintenant contrôler l’équivalence d’un module reçu avec une référence locale. Il reconstruit le problème et vérifie la preuve avec Python et Wasmtime. [Protocole, mesures et essais de falsification](CERTIFICATS.md)
 
 **Vérifier un calcul sur deux entiers de 32 bits.** Le fragment d’écart appris sur des octets a été transféré sur 32 bits, puis réutilisé pour synthétiser une règle d’alerte. Un destinataire vérifie les binaires sur les 2⁶⁴ entrées possibles par raisonnement symbolique. [Démonstration, contre-exemples et limites](VERIFICATION32.md)
