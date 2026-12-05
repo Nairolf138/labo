@@ -6,6 +6,8 @@ On donne à un programme des données ou un état de départ, puis il en déduit
 
 Une action peut mériter d’être exécutée alors que sa réponse immédiate est constante. Elle peut rendre l’étape suivante informative. À l’inverse, une lecture informative peut effacer la seule autre mesure qui permettrait de conclure.
 
+**Suite de l’expérience.** Un processus a appris une loi à partir de transitions observées. Un autre l’a vérifiée dans un instrument différent et l’a utilisée pour y synthétiser 24 fonctions réversibles. [Critère, mesures et reproduction](LOIS.md)
+
 ## Hypothèses et résultats
 
 Si l’ordre des opérations change l’information disponible, un programme adaptatif devrait parfois répondre avec moins de mesures qu’une suite fixée à l’avance, ou réussir là où aucune suite fixe ne suffit. Si un nouvel instrument peut capturer certains signaux simultanément, le calcul devrait pouvoir produire une nouvelle lecture qui expose uniquement la distinction demandée.
