@@ -1,0 +1,9 @@
+# Deuxième série, décidée après le premier échec
+
+La première série figure dans `resultats-initial.json`. Les six propositions expérimentales manquent l’objectif de fréquence. La proposition à 210 cellules atteint au pire 76,52 MHz. Le routage montre une chaîne de douze niveaux logiques sur un chemin critique. L’inspection exploratoire des supports révèle aussi que plusieurs fils interviennent dans exactement les mêmes sorties. Ces observations ont servi à concevoir la seconde méthode sur cette même cible.
+
+L’hypothèse révisée est qu’un partage peu profond, choisi selon la fréquence de réutilisation et la possibilité de réemployer des sorties intermédiaires, peut conserver une avance de surface à 80 MHz. Le logiciel peut classer les familles de tables par le nombre de réutilisations de groupes tenant dans une LUT. Il peut aussi substituer une sortie déjà calculée dans une expression plus grande. Aucun numéro de fil, nom de signal ni emplacement de la cible ne figure dans sa règle.
+
+Le circuit, le contrat fonctionnel, l’objectif de surface, le seuil de 80 MHz et le plafond de 300 secondes CPU par bras sont reconduits. Chaque bras a six synthèses, trois routages de sélection (211, 223, 227) et trois routages pour le finaliste gelé (307, 311, 313). La référence amont conserve ses six réglages. Le témoin par paires reçoit la sélection automatique de famille, le réemploi des sorties et des variantes bornées en profondeur, ainsi qu’une option de conservation du circuit amont. Pour la synthèse, les deux optimiseurs peuvent émettre des LUT ou des portes remappables.
+
+Le succès exige de battre tous les finalistes et toutes les variantes de référence admissibles des deux séries en nombre de cellules. Les coûts des deux séries seront publiés. Cette seconde série est une nouvelle mesure après développement sur la même cible. La généralisation à un autre circuit reste une question ouverte.

@@ -1,0 +1,603 @@
+{
+  "revision": "77320a9471d19c7dd383914bc049e02d9f4f1ffb",
+  "source_sha256": {
+    "axis_eth_fcs_check.v": "af5c29694f070a5fe550e46557ac07d1f4e276767a275bdcfbb379072cd48a9b",
+    "lfsr.v": "5502c8203b0dfc7246c1a2de93e60c199ded3c1d7840b106350d714f72a9a079"
+  },
+  "limit_cpu_s_per_arm": 300,
+  "tools": {
+    "yowasp-yosys": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+    "yowasp-nextpnr-ice40": "\"yowasp-nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.11.1)"
+  },
+  "arms": {
+    "upstream": {
+      "variants": [
+        {
+          "variant": 0,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 109.13455963134766,
+              "cells": 219,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 111.25946044921875,
+              "cells": 219,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 117.96625518798828,
+              "cells": 219,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 4.465,
+          "cumulative_cpu_s": 4.465
+        },
+        {
+          "variant": 1,
+          "style": "LOOP",
+          "setting": "-dff",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 116.04967498779297,
+              "cells": 229,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 118.68028259277344,
+              "cells": 229,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 130.82156372070312,
+              "cells": 229,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 5.73,
+          "cumulative_cpu_s": 10.195
+        },
+        {
+          "variant": 2,
+          "style": "LOOP",
+          "setting": "-nodffe",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 113.83039093017578,
+              "cells": 258,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 117.67474365234375,
+              "cells": 258,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 117.57789611816406,
+              "cells": 258,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 4.505,
+          "cumulative_cpu_s": 14.7
+        },
+        {
+          "variant": 3,
+          "style": "REDUCTION",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 111.9570083618164,
+              "cells": 215,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 129.87013244628906,
+              "cells": 215,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 125.75452423095703,
+              "cells": 215,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 4.267,
+          "cumulative_cpu_s": 18.967
+        },
+        {
+          "variant": 4,
+          "style": "REDUCTION",
+          "setting": "-dff",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 111.52001953125,
+              "cells": 220,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 126.42225646972656,
+              "cells": 220,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 116.33318328857422,
+              "cells": 220,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 4.889,
+          "cumulative_cpu_s": 23.857
+        },
+        {
+          "variant": 5,
+          "style": "REDUCTION",
+          "setting": "-nodffe",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 134.8981475830078,
+              "cells": 248,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 118.45533752441406,
+              "cells": 248,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 128.93243408203125,
+              "cells": 248,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 4.125,
+          "cumulative_cpu_s": 27.982
+        }
+      ],
+      "finalist": {
+        "variant": 3,
+        "confirmation": [
+          {
+            "seed": 101,
+            "mhz": 121.83235931396484,
+            "cells": 215,
+            "ram": 0,
+            "dsp": 0
+          },
+          {
+            "seed": 103,
+            "mhz": 119.4457778930664,
+            "cells": 215,
+            "ram": 0,
+            "dsp": 0
+          },
+          {
+            "seed": 107,
+            "mhz": 123.25897216796875,
+            "cells": 215,
+            "ram": 0,
+            "dsp": 0
+          }
+        ],
+        "qualifies": true,
+        "proof": {
+          "registers": 93,
+          "compared_output_bits_including_register_pins": 331
+        }
+      },
+      "cpu_s": 33.648
+    },
+    "pairs": {
+      "variants": [
+        {
+          "variant": 0,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 61.31208038330078,
+              "cells": 236,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 58.837371826171875,
+              "cells": 236,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 61.31208038330078,
+              "cells": 236,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 3.962,
+          "cumulative_cpu_s": 3.962
+        },
+        {
+          "variant": 1,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 52.061641693115234,
+              "cells": 236,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 51.24000549316406,
+              "cells": 236,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 52.061641693115234,
+              "cells": 236,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.143,
+          "cumulative_cpu_s": 6.105
+        },
+        {
+          "variant": 2,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 57.88377380371094,
+              "cells": 233,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 55.500057220458984,
+              "cells": 233,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 57.88377380371094,
+              "cells": 233,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.444,
+          "cumulative_cpu_s": 8.549
+        },
+        {
+          "variant": 3,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 60.8420524597168,
+              "cells": 234,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 59.056278228759766,
+              "cells": 234,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 60.8420524597168,
+              "cells": 234,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.346,
+          "cumulative_cpu_s": 10.895
+        },
+        {
+          "variant": 4,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 61.54982376098633,
+              "cells": 238,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 61.54982376098633,
+              "cells": 238,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 61.54982376098633,
+              "cells": 238,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.319,
+          "cumulative_cpu_s": 13.214
+        },
+        {
+          "variant": 5,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 61.07616424560547,
+              "cells": 238,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 58.62008285522461,
+              "cells": 238,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 58.62008285522461,
+              "cells": 238,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.401,
+          "cumulative_cpu_s": 15.615
+        }
+      ],
+      "finalist": null,
+      "cpu_s": 15.615
+    },
+    "groups": {
+      "variants": [
+        {
+          "variant": 0,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 78.7525634765625,
+              "cells": 210,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 76.5169448852539,
+              "cells": 210,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 76.5169448852539,
+              "cells": 210,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 4.281,
+          "cumulative_cpu_s": 4.281
+        },
+        {
+          "variant": 1,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 73.52400970458984,
+              "cells": 212,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 73.52400970458984,
+              "cells": 212,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 73.52400970458984,
+              "cells": 212,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.442,
+          "cumulative_cpu_s": 6.723
+        },
+        {
+          "variant": 2,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 80.07687377929688,
+              "cells": 211,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 76.8875961303711,
+              "cells": 211,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 79.58615112304688,
+              "cells": 211,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.65,
+          "cumulative_cpu_s": 9.373
+        },
+        {
+          "variant": 3,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 76.5989990234375,
+              "cells": 213,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 78.83948516845703,
+              "cells": 213,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 74.48235321044922,
+              "cells": 213,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.354,
+          "cumulative_cpu_s": 11.727
+        },
+        {
+          "variant": 4,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 65.8327865600586,
+              "cells": 214,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 68.68132019042969,
+              "cells": 214,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 68.68132019042969,
+              "cells": 214,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.567,
+          "cumulative_cpu_s": 14.294
+        },
+        {
+          "variant": 5,
+          "style": "LOOP",
+          "setting": "",
+          "selection": [
+            {
+              "seed": 11,
+              "mhz": 73.52400970458984,
+              "cells": 211,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 23,
+              "mhz": 73.52400970458984,
+              "cells": 211,
+              "ram": 0,
+              "dsp": 0
+            },
+            {
+              "seed": 37,
+              "mhz": 71.57171630859375,
+              "cells": 211,
+              "ram": 0,
+              "dsp": 0
+            }
+          ],
+          "cpu_s": 2.733,
+          "cumulative_cpu_s": 17.027
+        }
+      ],
+      "finalist": null,
+      "cpu_s": 17.027
+    }
+  },
+  "verdict": "inconclusive"
+}
