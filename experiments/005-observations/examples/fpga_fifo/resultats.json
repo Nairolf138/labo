@@ -1,0 +1,348 @@
+{
+  "zipcpu": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+  "pulp": "e73baaec2ca665cd80c3c384e9258e35242b829c",
+  "observedTransitions": 16166,
+  "lawSha256": "47250df6ef72093dda808d7e057cc929c953be15e21a1dc8ed4ba3b3d5605ddb",
+  "affineDelta": [
+    0,
+    1,
+    -1
+  ],
+  "policiesConsidered": 16,
+  "legalPolicies": 2,
+  "refusalExpression": "(physically_full && !pop_i)",
+  "results": {
+    "original": {
+      "sizes": {
+        "4x8": {
+          "physicalDepth": 4,
+          "simulation": {
+            "exchange": [
+              2048,
+              4096
+            ],
+            "stream": [
+              2048,
+              2048
+            ],
+            "checked": [
+              16154,
+              8442,
+              8439
+            ]
+          },
+          "placeAndRoute": [
+            {
+              "seed": 1,
+              "mhz": 255.5583953857422,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 2,
+              "mhz": 206.86801147460938,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 3,
+              "mhz": 216.59085083007812,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 4,
+              "mhz": 247.77008056640625,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 5,
+              "mhz": 223.3638458251953,
+              "cells": 93,
+              "ram": 0
+            }
+          ],
+          "medianMHz": 223.3638458251953,
+          "modeledMillionExchangesPerSecond": 111.68192291259766,
+          "modeledMillionStreamReadsPerSecond": 223.3638458251953
+        },
+        "16x8": {
+          "physicalDepth": 16,
+          "simulation": {
+            "exchange": [
+              2048,
+              4096
+            ],
+            "stream": [
+              2048,
+              2048
+            ],
+            "checked": [
+              16166,
+              8906,
+              8891
+            ]
+          },
+          "placeAndRoute": [
+            {
+              "seed": 1,
+              "mhz": 157.20797729492188,
+              "cells": 301,
+              "ram": 0
+            },
+            {
+              "seed": 2,
+              "mhz": 165.04373168945312,
+              "cells": 301,
+              "ram": 0
+            },
+            {
+              "seed": 3,
+              "mhz": 156.17678833007812,
+              "cells": 301,
+              "ram": 0
+            },
+            {
+              "seed": 4,
+              "mhz": 164.25755310058594,
+              "cells": 301,
+              "ram": 0
+            },
+            {
+              "seed": 5,
+              "mhz": 156.12802124023438,
+              "cells": 301,
+              "ram": 0
+            }
+          ],
+          "medianMHz": 157.20797729492188,
+          "modeledMillionExchangesPerSecond": 78.60398864746094,
+          "modeledMillionStreamReadsPerSecond": 157.20797729492188
+        }
+      },
+      "boundedFormalStepsIncludingReset": 12
+    },
+    "adapted": {
+      "sizes": {
+        "4x8": {
+          "physicalDepth": 4,
+          "simulation": {
+            "exchange": [
+              2048,
+              2048
+            ],
+            "stream": [
+              2048,
+              2048
+            ],
+            "checked": [
+              14106,
+              8512,
+              8508
+            ]
+          },
+          "placeAndRoute": [
+            {
+              "seed": 1,
+              "mhz": 226.5518798828125,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 2,
+              "mhz": 196.07843017578125,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 3,
+              "mhz": 234.7417755126953,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 4,
+              "mhz": 226.5518798828125,
+              "cells": 93,
+              "ram": 0
+            },
+            {
+              "seed": 5,
+              "mhz": 196.07843017578125,
+              "cells": 93,
+              "ram": 0
+            }
+          ],
+          "medianMHz": 226.5518798828125,
+          "modeledMillionExchangesPerSecond": 226.5518798828125,
+          "modeledMillionStreamReadsPerSecond": 226.5518798828125
+        },
+        "16x8": {
+          "physicalDepth": 16,
+          "simulation": {
+            "exchange": [
+              2048,
+              2048
+            ],
+            "stream": [
+              2048,
+              2048
+            ],
+            "checked": [
+              14118,
+              8911,
+              8895
+            ]
+          },
+          "placeAndRoute": [
+            {
+              "seed": 1,
+              "mhz": 170.27072143554688,
+              "cells": 302,
+              "ram": 0
+            },
+            {
+              "seed": 2,
+              "mhz": 170.27072143554688,
+              "cells": 302,
+              "ram": 0
+            },
+            {
+              "seed": 3,
+              "mhz": 163.63934326171875,
+              "cells": 302,
+              "ram": 0
+            },
+            {
+              "seed": 4,
+              "mhz": 153.7751922607422,
+              "cells": 302,
+              "ram": 0
+            },
+            {
+              "seed": 5,
+              "mhz": 154.82272338867188,
+              "cells": 302,
+              "ram": 0
+            }
+          ],
+          "medianMHz": 163.63934326171875,
+          "modeledMillionExchangesPerSecond": 163.63934326171875,
+          "modeledMillionStreamReadsPerSecond": 163.63934326171875
+        }
+      },
+      "boundedFormalStepsIncludingReset": 12
+    },
+    "headroom": {
+      "sizes": {
+        "4x8": {
+          "physicalDepth": 5,
+          "simulation": {
+            "exchange": [
+              2048,
+              2048
+            ],
+            "stream": [
+              2048,
+              2048
+            ],
+            "checked": [
+              14108,
+              8568,
+              8564
+            ]
+          },
+          "placeAndRoute": [
+            {
+              "seed": 1,
+              "mhz": 194.62826538085938,
+              "cells": 110,
+              "ram": 0
+            },
+            {
+              "seed": 2,
+              "mhz": 194.62826538085938,
+              "cells": 110,
+              "ram": 0
+            },
+            {
+              "seed": 3,
+              "mhz": 194.62826538085938,
+              "cells": 110,
+              "ram": 0
+            },
+            {
+              "seed": 4,
+              "mhz": 194.62826538085938,
+              "cells": 110,
+              "ram": 0
+            },
+            {
+              "seed": 5,
+              "mhz": 194.62826538085938,
+              "cells": 110,
+              "ram": 0
+            }
+          ],
+          "medianMHz": 194.62826538085938,
+          "modeledMillionExchangesPerSecond": 194.62826538085938,
+          "modeledMillionStreamReadsPerSecond": 194.62826538085938
+        },
+        "16x8": {
+          "physicalDepth": 17,
+          "simulation": {
+            "exchange": [
+              2048,
+              2048
+            ],
+            "stream": [
+              2048,
+              2048
+            ],
+            "checked": [
+              14120,
+              8916,
+              8900
+            ]
+          },
+          "placeAndRoute": [
+            {
+              "seed": 1,
+              "mhz": 140.88475036621094,
+              "cells": 347,
+              "ram": 0
+            },
+            {
+              "seed": 2,
+              "mhz": 141.02383422851562,
+              "cells": 347,
+              "ram": 0
+            },
+            {
+              "seed": 3,
+              "mhz": 147.57969665527344,
+              "cells": 347,
+              "ram": 0
+            },
+            {
+              "seed": 4,
+              "mhz": 145.0326385498047,
+              "cells": 347,
+              "ram": 0
+            },
+            {
+              "seed": 5,
+              "mhz": 139.10140991210938,
+              "cells": 347,
+              "ram": 0
+            }
+          ],
+          "medianMHz": 141.02383422851562,
+          "modeledMillionExchangesPerSecond": 141.02383422851562,
+          "modeledMillionStreamReadsPerSecond": 141.02383422851562
+        }
+      }
+    }
+  }
+}

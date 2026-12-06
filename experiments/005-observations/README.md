@@ -6,6 +6,8 @@ On donne à un programme des données ou un état de départ, puis il en déduit
 
 Une action peut mériter d’être exécutée alors que sa réponse immédiate est constante. Elle peut rendre l’étape suivante informative. À l’inverse, une lecture informative peut effacer la seule autre mesure qui permettrait de conclure.
 
+**Mise à l’épreuve sur deux circuits indépendants.** Une loi apprise sur la FIFO de ZipCPU a servi à modifier celle de PULP. L’essai mesure les cycles, les cellules logiques et la fréquence après placement et routage, avec une case libre comme alternative. [Transfert RTL et coût FPGA](FPGA.md)
+
 **Suite de l’expérience.** Un processus a appris une loi à partir de transitions observées. Un autre l’a vérifiée dans un instrument différent et l’a utilisée pour y synthétiser 24 fonctions réversibles. [Critère, mesures et reproduction](LOIS.md)
 
 ## Hypothèses et résultats
